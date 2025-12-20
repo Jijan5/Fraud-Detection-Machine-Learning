@@ -9,9 +9,6 @@ __pycache__/
 #ignore all csv files
 *.csv
 
-#machine learning
-main.ipynb
-
 #models
 /models/
 *.pkl
