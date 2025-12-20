@@ -79,7 +79,7 @@ with st.form("transaction_form"):
                 if os.path.exists(csv_file):
                     try:
                         df_existing = pd.read_csv(csv_file)
-                        next_row = len(df_existing) + 1
+                        next_row = len(df_existing) + 2
                     except:
                         next_row = 1
                 else:
